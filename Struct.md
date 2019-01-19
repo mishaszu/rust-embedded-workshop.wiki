@@ -50,3 +50,8 @@ impl<W> Test<W> {
     }
 }
 ```
+
+## Tuple struct
+```rust
+struct Color(u8, u8, u8);
+```
