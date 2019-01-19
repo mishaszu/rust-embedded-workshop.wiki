@@ -20,8 +20,33 @@ impl User {
     }
   }
 }
+
 impl User {
   fn print(&self) {
     println!("user name: {}", self.username);
   }
 }
+```
+
+## struct with generics and lifetime
+```rust
+struct Point<T> {
+  x: T,
+  y: T,
+}
+
+struct Shape<'a, T> {
+  name: &'a str,
+  element: T,
+}
+
+struct Test<T> {
+    element: T,
+}
+
+impl<W> Test<W> {
+    fn run(&self) -> &W {
+        &self.element
+    }
+}
+```
